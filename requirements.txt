@@ -1,0 +1,8 @@
+python-telegram-bot
+openai
+pandas
+numpy
+scikit-learn
+scipy
+openpyxl
+python-dotenv
